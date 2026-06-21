@@ -16,7 +16,7 @@ const outfit = Outfit({
 export const metadata = {
   title: "Smart EMI Calculator",
   description: "Calculate EMI, total interest, total payment and view loan breakdown instantly with this free Smart EMI Calculator.",
-  authors: [{ name: "Sahil" }],
+  authors: [{ name: "Sahil Yadav" }],
 };
 
 export default function RootLayout({ children }) {

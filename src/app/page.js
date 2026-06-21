@@ -61,7 +61,7 @@ Total Interest Payable: ${formatINR(results.totalInterest)}
 Total Amount Payable: ${formatINR(results.totalPayment)}
 -----------------------------
 Generated via Smart EMI Calculator
-Developed by Sahil (iamsahilydv@gmail.com)
+Developed by Sahil Yadav (100nukhola123@gmail.com)
 Built for Digital Heroes: https://digitalheroesco.com
 `;
 
@@ -86,8 +86,8 @@ Built for Digital Heroes: https://digitalheroesco.com
     let reportText = `=====================================================
           SMART EMI CALCULATOR - LOAN REPORT
 =====================================================
-Developed by: Sahil
-Email: iamsahilydv@gmail.com
+Developed by: Sahil Yadav
+Email: 100nukhola123@gmail.com
 Generated on: ${dateStr}
 
 LOAN PARAMETERS:
